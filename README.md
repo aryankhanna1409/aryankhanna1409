@@ -150,10 +150,6 @@ I'm finishing a **B.Tech in Robotics & Automation** at Symbiosis Institute of Te
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aryankhanna1409/aryankhanna1409/output/snake-light.svg" /><img src="https://raw.githubusercontent.com/aryankhanna1409/aryankhanna1409/output/snake-dark.svg" width="100%" alt="Contribution snake" /></picture>
-</p>
-
-<p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="assets/light/languages.svg" /><img src="assets/languages.svg" width="100%" alt="Language mix" /></picture>
 </p>
 
