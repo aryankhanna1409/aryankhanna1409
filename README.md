@@ -66,7 +66,7 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
       <h3><a href="https://github.com/aryankhanna1409/nexus">A.T.H.E.N.A.</a> <sub><code>software · AI ops</code></sub></h3>
       Watches 17 telecom network KPIs, finds the root cause of a fault and fixes it, with a human approving in Slack or Teams.<br>
       <b>90/90</b> faults caught and root-caused · <b>0</b> false alarms in 600 cell-hours <sub>(synthetic data)</sub><br>
-      <sub>C · FastAPI · PyTorch GRU · Isolation Forest · Grafana · v1: <a href="https://github.com/aryankhanna1409/side-quests/tree/main/nexus">nexus</a></sub>
+      <sub>C · FastAPI · PyTorch GRU · Isolation Forest · Grafana</sub>
     </td>
   </tr>
   <tr>
@@ -111,14 +111,14 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
 <sub>The tiny ones live together in <a href="https://github.com/aryankhanna1409/side-quests">side-quests</a>.</sub>
 
 <details>
-<summary><b>🎒 Open the bag (12 projects)</b></summary>
+<summary><b>🎒 Open the bag (11 projects)</b></summary>
 <br>
 
 <table>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/finintel"><img src="assets/demos/finintel.gif" alt="finintel demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/finintel">finintel</a></b><br><sub>Financial research that cites an SEC filing for every claim</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/nexus"><img src="assets/demos/nexus.gif" alt="nexus demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/nexus">nexus</a></b><br><sub>v1 of A.T.H.E.N.A.: telecom fault detection with a policy-gated fixing agent</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded"><img src="assets/demos/dishdecoded.gif" alt="DishDecoded demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded">DishDecoded</a></b><br><sub>Point your phone at a menu, get each dish, its allergens and a recipe</sub></td>
+    <td width="33%" valign="top"></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/one-click-crave"><img src="assets/demos/one-click-crave.gif" alt="One Click Crave demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/one-click-crave">One Click Crave</a></b><br><sub>"What should I eat?" answered in one click, readable by anyone · <a href="https://one-click-crave.base44.app/">live</a></sub></td>
