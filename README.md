@@ -41,7 +41,7 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
 | Arduino, STM32, Jetson, IoT | RAG, LLM agents, PyTorch, YOLO |
 | DD Robocon 2026 National Finals, IIT Delhi | Published ML research · AWS AI Practitioner |
 
-**The loop I keep building:** `MOVE` [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot) → `SEE` [Sentinel](https://github.com/aryankhanna1409/sentinel) → `KNOW` [finintel](https://github.com/aryankhanna1409/finintel) → `ACT` [A.T.H.E.N.A.](https://github.com/aryankhanna1409/a.t.h.e.n.a) → `SHIP` [DishDecoded](https://github.com/aryankhanna1409/dishdecoded)
+**The loop I keep building:** `MOVE` [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot) → `SEE` [Sentinel](https://github.com/aryankhanna1409/sentinel) → `KNOW` [finintel](https://github.com/aryankhanna1409/finintel) → `ACT` [A.T.H.E.N.A.](https://github.com/aryankhanna1409/a.t.h.e.n.a) → `SHIP` [DishDecoded](https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded)
 
 <sub>🔭 Now: taking A.T.H.E.N.A. from synthetic to real data · 💬 Ask me about: YOLO pipelines, ROS 2, RAG, robot swarms · ☕ Coffee nerd · he/him</sub>
 
@@ -66,7 +66,7 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
       <h3><a href="https://github.com/aryankhanna1409/a.t.h.e.n.a">A.T.H.E.N.A.</a> <sub><code>software · AI ops</code></sub></h3>
       Watches 17 telecom network KPIs, finds the root cause of a fault and fixes it, with a human approving in Slack or Teams.<br>
       <b>90/90</b> faults caught and root-caused · <b>0</b> false alarms in 600 cell-hours <sub>(synthetic data)</sub><br>
-      <sub>C · FastAPI · PyTorch GRU · Isolation Forest · Grafana · v1: <a href="https://github.com/aryankhanna1409/nexus">nexus</a></sub>
+      <sub>C · FastAPI · PyTorch GRU · Isolation Forest · Grafana · v1: <a href="https://github.com/aryankhanna1409/side-quests/tree/main/nexus">nexus</a></sub>
     </td>
   </tr>
   <tr>
@@ -89,12 +89,6 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
       <h3><a href="https://github.com/aryankhanna1409/finintel">finintel</a> <sub><code>software · RAG</code></sub></h3>
       <i>An AI answer without receipts is just a guess.</i> finintel won't say anything it can't cite back to an SEC filing.<br>
       <sub>Hybrid RAG · knowledge graph · SEC EDGAR · 64 offline tests</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aryankhanna1409/dishdecoded"><img src="assets/demos/dishdecoded.gif" alt="DishDecoded demo" width="100%" /></a>
-      <h3><a href="https://github.com/aryankhanna1409/dishdecoded">DishDecoded</a> <sub><code>software · product</code></sub></h3>
-      <i>Ever stared at a menu with no idea what anything is?</i> Point your phone at it and get the dish, its allergens, its story and a recipe.<br>
-      <sub>Next.js · TypeScript · vision model · structured outputs</sub>
     </td>
   </tr>
 </table>
@@ -120,29 +114,34 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
 
 ### `SCENE 03 — SIDE QUESTS`
 
-<a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests"><img src="assets/banners/side-quests.svg" width="100%" alt="Side quests: small builds, each made to fix one oddly specific problem" /></a>
+<a href="https://github.com/aryankhanna1409/side-quests"><img src="assets/banners/side-quests.svg" width="100%" alt="Side quests: small builds, each made to fix one oddly specific problem" /></a>
 
-<sub>The tiny ones live together in the <a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests">side-quests</a> folder.</sub>
+<sub>The tiny ones live together in <a href="https://github.com/aryankhanna1409/side-quests">side-quests</a>.</sub>
 
 <details>
-<summary><b>🎒 Open the bag (9 projects)</b></summary>
+<summary><b>🎒 Open the bag (11 projects)</b></summary>
 <br>
 
 <table>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/one-click-crave"><img src="assets/demos/one-click-crave.gif" alt="One Click Crave demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/one-click-crave">One Click Crave</a></b><br><sub>"What should I eat?" answered in one click, readable by anyone · <a href="https://one-click-crave.base44.app/">live</a></sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/overthinkers-assistant"><img src="assets/demos/overthinkers-assistant.gif" alt="Overthinker's Assistant demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/overthinkers-assistant">Overthinker's Assistant</a></b><br><sub>Type a decision, get pros, cons, sarcasm and a decision tree</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/kinematics-calculator"><img src="assets/demos/kinematics-calculator.gif" alt="Kinematics Calculator demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/kinematics-calculator">Kinematics Calculator</a></b><br><sub>Forward and inverse kinematics for 1–6 DOF arms, animated in 3D</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded"><img src="assets/demos/dishdecoded.gif" alt="DishDecoded demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded">DishDecoded</a></b><br><sub>Point your phone at a menu, get each dish, its allergens and a recipe</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/nexus"><img src="assets/demos/nexus.gif" alt="nexus demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/nexus">nexus</a></b><br><sub>v1 of A.T.H.E.N.A.: telecom fault detection with a policy-gated fixing agent</sub></td>
+    <td width="33%" valign="top"></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/SnackSave"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/snacksave.svg" /><img src="assets/banners/snacksave.svg" alt="SnackSave" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/SnackSave">SnackSave</a></b><br><sub>Android app that taps your shoulder before an unnecessary coffee</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/fakespotter"><img src="assets/demos/fakespotter.gif" alt="fakespotter demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/fakespotter">fakespotter</a></b><br><sub>Scores how Reddit talks about counterfeit goods, thread by thread</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/credit-card"><img src="assets/demos/credit-card.gif" alt="credit-card notebook charts" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/credit-card">Credit-card rewards</a></b><br><sub>Notebooks behind my published reward-personalisation model</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/one-click-crave"><img src="assets/demos/one-click-crave.gif" alt="One Click Crave demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/one-click-crave">One Click Crave</a></b><br><sub>"What should I eat?" answered in one click, readable by anyone · <a href="https://one-click-crave.base44.app/">live</a></sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/overthinkers-assistant"><img src="assets/demos/overthinkers-assistant.gif" alt="Overthinker's Assistant demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/overthinkers-assistant">Overthinker's Assistant</a></b><br><sub>Type a decision, get pros, cons, sarcasm and a decision tree</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/kinematics-calculator"><img src="assets/demos/kinematics-calculator.gif" alt="Kinematics Calculator demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/kinematics-calculator">Kinematics Calculator</a></b><br><sub>Forward and inverse kinematics for 1–6 DOF arms, animated in 3D</sub></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/murdle"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/murdle.svg" /><img src="assets/banners/murdle.svg" alt="Murdle" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/murdle">Murdle</a></b><br><sub>Terminal whodunit with a smug LLM detective who knows the answer</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/auto_wordle"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/auto_wordle.svg" /><img src="assets/banners/auto_wordle.svg" alt="auto_wordle" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/auto_wordle">auto_wordle</a></b><br><sub>Opens today's Wordle, reads the tiles and solves it for you</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/style-transfer-cnn"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/style-transfer-cnn.svg" /><img src="assets/banners/style-transfer-cnn.svg" alt="Style Transfer" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/aryankhanna1409/tree/main/side-quests/style-transfer-cnn">Style Transfer</a></b><br><sub>Repaint any photo in another image's style, on VGG-19</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/snacksave"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/snacksave.svg" /><img src="assets/banners/snacksave.svg" alt="SnackSave" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/snacksave">SnackSave</a></b><br><sub>Android app that taps your shoulder before an unnecessary coffee</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/fakespotter"><img src="assets/demos/fakespotter.gif" alt="fakespotter demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/fakespotter">fakespotter</a></b><br><sub>Scores how Reddit talks about counterfeit goods, thread by thread</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/credit-card"><img src="assets/demos/credit-card.gif" alt="credit-card notebook charts" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/credit-card">Credit-card rewards</a></b><br><sub>Notebooks behind my published reward-personalisation model</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/murdle"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/murdle.svg" /><img src="assets/banners/murdle.svg" alt="Murdle" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/murdle">Murdle</a></b><br><sub>Terminal whodunit with a smug LLM detective who knows the answer</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/auto_wordle"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/auto_wordle.svg" /><img src="assets/banners/auto_wordle.svg" alt="auto_wordle" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/auto_wordle">auto_wordle</a></b><br><sub>Opens today's Wordle, reads the tiles and solves it for you</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/style-transfer-cnn"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/style-transfer-cnn.svg" /><img src="assets/banners/style-transfer-cnn.svg" alt="Style Transfer" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/style-transfer-cnn">Style Transfer</a></b><br><sub>Repaint any photo in another image's style, on VGG-19</sub></td>
   </tr>
 </table>
 
