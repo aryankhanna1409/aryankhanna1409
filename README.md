@@ -71,7 +71,7 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/aryankhanna1409/autonomous-bot"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/autonomous-bot.svg" /><img src="assets/banners/autonomous-bot.svg" alt="autonomous-bot" width="100%" /></picture></a>
+      <a href="https://github.com/aryankhanna1409/autonomous-bot"><img src="assets/demos/autonomous-bot.gif" alt="autonomous-bot demo: nearest-robot vs auction task allocation on the clinic map" width="100%" /></a>
       <h3><a href="https://github.com/aryankhanna1409/autonomous-bot">autonomous-bot</a> <sub><code>robotics · research</code></sub></h3>
       <i>Somebody still pushes the supply trolley down the corridor.</i> This robot maps the floor, finds its way and bids for jobs in a swarm.<br>
       <sub>ROS 2 · Nav2 · SLAM · ESKF · MQTT dashboard · OpenRMF</sub>
@@ -134,8 +134,8 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/SnackSave"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/snacksave.svg" /><img src="assets/banners/snacksave.svg" alt="SnackSave" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/SnackSave">SnackSave</a></b><br><sub>Android app that taps your shoulder before an unnecessary coffee</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/fakespotter"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/fakespotter.svg" /><img src="assets/banners/fakespotter.svg" alt="fakespotter" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/fakespotter">fakespotter</a></b><br><sub>Scores how Reddit talks about counterfeit goods, thread by thread</sub></td>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/credit-card"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/credit-card.svg" /><img src="assets/banners/credit-card.svg" alt="credit-card" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/credit-card">Credit-card rewards</a></b><br><sub>Notebooks behind my published reward-personalisation model</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/fakespotter"><img src="assets/demos/fakespotter.gif" alt="fakespotter demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/fakespotter">fakespotter</a></b><br><sub>Scores how Reddit talks about counterfeit goods, thread by thread</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/credit-card"><img src="assets/demos/credit-card.gif" alt="credit-card notebook charts" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/credit-card">Credit-card rewards</a></b><br><sub>Notebooks behind my published reward-personalisation model</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/murdle"><picture><source media="(prefers-color-scheme: light)" srcset="assets/light/banners/murdle.svg" /><img src="assets/banners/murdle.svg" alt="Murdle" width="100%" /></picture></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/murdle">Murdle</a></b><br><sub>Terminal whodunit with a smug LLM detective who knows the answer</sub></td>
