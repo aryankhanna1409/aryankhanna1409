@@ -88,12 +88,8 @@ I'm finishing a **B.Tech in Robotics & Automation** at Symbiosis Institute of Te
 | PID differential drive | LiDAR indexing (KD-tree) | Data analytics | Arduino · STM32 · Jetson |
 | Kinematics (DH) · IoT | | LLM apps · Power BI | |
 
-#### `PROBLEM SOLVING · LEETCODE`
-
-<sub>Working through DSA pattern by pattern, mostly in Python, with C on the side.</sub>
-
 <p align="center">
-  <a href="https://leetcode.com/u/chiken1/"><picture><source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/chiken1?theme=light&font=JetBrains%20Mono&ext=heatmap" /><img src="https://leetcard.jacoblin.cool/chiken1?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="500" alt="LeetCode stats: problems solved by difficulty and a yearly heatmap" /></picture></a>
+  <a href="https://leetcode.com/u/chiken1/"><picture><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/LeetCode-chiken1-eaeef2?style=for-the-badge&logo=leetcode&logoColor=0e7490" /><img src="https://img.shields.io/badge/LeetCode-chiken1-0b1020?style=for-the-badge&logo=leetcode&logoColor=67e8f9" alt="LeetCode: chiken1" /></picture></a>
 </p>
 
 ---
