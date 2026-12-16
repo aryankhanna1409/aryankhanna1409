@@ -41,7 +41,7 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
 | Arduino, STM32, Jetson, IoT | RAG, LLM agents, PyTorch, YOLO |
 | DD Robocon 2026 National Finals, IIT Delhi | Published ML research · AWS AI Practitioner |
 
-**The loop I keep building:** `MOVE` [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot) → `SEE` [Sentinel](https://github.com/aryankhanna1409/sentinel) → `KNOW` [finintel](https://github.com/aryankhanna1409/finintel) → `ACT` [A.T.H.E.N.A.](https://github.com/aryankhanna1409/a.t.h.e.n.a) → `SHIP` [DishDecoded](https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded)
+**The loop I keep building:** `MOVE` [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot) → `SEE` [Sentinel](https://github.com/aryankhanna1409/sentinel) → `KNOW` [finintel](https://github.com/aryankhanna1409/side-quests/tree/main/finintel) → `ACT` [A.T.H.E.N.A.](https://github.com/aryankhanna1409/a.t.h.e.n.a) → `SHIP` [DishDecoded](https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded)
 
 <sub>🔭 Now: taking A.T.H.E.N.A. from synthetic to real data · 💬 Ask me about: YOLO pipelines, ROS 2, RAG, robot swarms · ☕ Coffee nerd · he/him</sub>
 
@@ -51,7 +51,7 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
 
 ### `SCENE 02 — BUILDS`
 
-<sub>Five main quests. Each one started with an itch.</sub>
+<sub>Four main quests. Each one started with an itch.</sub>
 
 <table>
   <tr>
@@ -83,14 +83,6 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
       <sub>Qwen2.5-7B · llama.cpp · knowledge graph · encrypted SQLite</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/aryankhanna1409/finintel"><img src="https://raw.githubusercontent.com/aryankhanna1409/finintel/main/assets/demo.gif" alt="finintel demo" width="100%" /></a>
-      <h3><a href="https://github.com/aryankhanna1409/finintel">finintel</a> <sub><code>software · RAG</code></sub></h3>
-      <i>An AI answer without receipts is just a guess.</i> finintel won't say anything it can't cite back to an SEC filing.<br>
-      <sub>Hybrid RAG · knowledge graph · SEC EDGAR · 64 offline tests</sub>
-    </td>
-  </tr>
 </table>
 
 <details>
@@ -119,14 +111,14 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
 <sub>The tiny ones live together in <a href="https://github.com/aryankhanna1409/side-quests">side-quests</a>.</sub>
 
 <details>
-<summary><b>🎒 Open the bag (11 projects)</b></summary>
+<summary><b>🎒 Open the bag (12 projects)</b></summary>
 <br>
 
 <table>
   <tr>
-    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded"><img src="assets/demos/dishdecoded.gif" alt="DishDecoded demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded">DishDecoded</a></b><br><sub>Point your phone at a menu, get each dish, its allergens and a recipe</sub></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/finintel"><img src="assets/demos/finintel.gif" alt="finintel demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/finintel">finintel</a></b><br><sub>Financial research that cites an SEC filing for every claim</sub></td>
     <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/nexus"><img src="assets/demos/nexus.gif" alt="nexus demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/nexus">nexus</a></b><br><sub>v1 of A.T.H.E.N.A.: telecom fault detection with a policy-gated fixing agent</sub></td>
-    <td width="33%" valign="top"></td>
+    <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded"><img src="assets/demos/dishdecoded.gif" alt="DishDecoded demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded">DishDecoded</a></b><br><sub>Point your phone at a menu, get each dish, its allergens and a recipe</sub></td>
   </tr>
   <tr>
     <td width="33%" valign="top"><a href="https://github.com/aryankhanna1409/side-quests/tree/main/one-click-crave"><img src="assets/demos/one-click-crave.gif" alt="One Click Crave demo" width="100%" /></a><br><b><a href="https://github.com/aryankhanna1409/side-quests/tree/main/one-click-crave">One Click Crave</a></b><br><sub>"What should I eat?" answered in one click, readable by anyone · <a href="https://one-click-crave.base44.app/">live</a></sub></td>
