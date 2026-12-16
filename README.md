@@ -78,7 +78,7 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/aryankhanna1409/A.E.T.H.E.R"><img src="https://raw.githubusercontent.com/aryankhanna1409/A.E.T.H.E.R/main/docs/brand/hero.gif" alt="AETHER" width="100%" /></a>
-      <h3><a href="https://github.com/aryankhanna1409/A.E.T.H.E.R">AETHER</a> <sub><code>software · local AI</code></sub></h3>
+      <h3><a href="https://github.com/aryankhanna1409/A.E.T.H.E.R">AETHER</a> <sub><code>software · local AI</code> <code>🚧 work in progress</code></sub></h3>
       <i>I wanted my own J.A.R.V.I.S. that never phones home.</i> A fully local voice assistant on a 4 GB laptop GPU, with seven memory layers and 49 tools behind a policy engine.<br>
       <sub>Qwen2.5-7B · llama.cpp · knowledge graph · encrypted SQLite</sub>
     </td>
