@@ -41,7 +41,7 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
 | Arduino, STM32, Jetson, IoT | RAG, LLM agents, PyTorch, YOLO |
 | DD Robocon 2026 National Finals, IIT Delhi | Published ML research · AWS AI Practitioner |
 
-**The loop I keep building:** `MOVE` [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot) → `SEE` [Sentinel](https://github.com/aryankhanna1409/sentinel) → `KNOW` [finintel](https://github.com/aryankhanna1409/side-quests/tree/main/finintel) → `ACT` [A.T.H.E.N.A.](https://github.com/aryankhanna1409/a.t.h.e.n.a) → `SHIP` [DishDecoded](https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded)
+**The loop I keep building:** `MOVE` [autonomous-bot](https://github.com/aryankhanna1409/autonomous-bot) → `SEE` [Sentinel](https://github.com/aryankhanna1409/sentinel) → `KNOW` [finintel](https://github.com/aryankhanna1409/side-quests/tree/main/finintel) → `ACT` [A.T.H.E.N.A.](https://github.com/aryankhanna1409/nexus) → `SHIP` [DishDecoded](https://github.com/aryankhanna1409/side-quests/tree/main/dishdecoded)
 
 <sub>🔭 Now: taking A.T.H.E.N.A. from synthetic to real data · 💬 Ask me about: YOLO pipelines, ROS 2, RAG, robot swarms · ☕ Coffee nerd · he/him</sub>
 
@@ -62,8 +62,8 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
       <sub>YOLO11 · ONNX · OpenCV · RGB-thermal fusion</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/aryankhanna1409/a.t.h.e.n.a"><img src="assets/demos/athena.gif" alt="A.T.H.E.N.A. demo" width="100%" /></a>
-      <h3><a href="https://github.com/aryankhanna1409/a.t.h.e.n.a">A.T.H.E.N.A.</a> <sub><code>software · AI ops</code></sub></h3>
+      <a href="https://github.com/aryankhanna1409/nexus"><img src="assets/demos/athena.gif" alt="A.T.H.E.N.A. demo" width="100%" /></a>
+      <h3><a href="https://github.com/aryankhanna1409/nexus">A.T.H.E.N.A.</a> <sub><code>software · AI ops</code></sub></h3>
       Watches 17 telecom network KPIs, finds the root cause of a fault and fixes it, with a human approving in Slack or Teams.<br>
       <b>90/90</b> faults caught and root-caused · <b>0</b> false alarms in 600 cell-hours <sub>(synthetic data)</sub><br>
       <sub>C · FastAPI · PyTorch GRU · Isolation Forest · Grafana · v1: <a href="https://github.com/aryankhanna1409/side-quests/tree/main/nexus">nexus</a></sub>
