@@ -51,7 +51,7 @@ I'm a robotics engineer who kept following the problem up the stack. A robot is 
 
 ### `SCENE 02 — BUILDS`
 
-<sub>Six main quests. Each one started with an itch.</sub>
+<sub>Five main quests. Each one started with an itch.</sub>
 
 <table>
   <tr>
